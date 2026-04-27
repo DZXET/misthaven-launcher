@@ -37,8 +37,8 @@
 ## 🔗 Links
 
 - [Discord](https://discord.gg/T3vRAAXmn5)
-- [By](https://guns.lol/dzxet)
+- [Creator](https://guns.lol/dzxet)
 
 ---
 
-<p align="center">Made with by DZXET</p>
+<p align="center">Made by DZXET</p>
